@@ -592,14 +592,15 @@
                                 <div class="flex-1"><label class="block font-semibold mb-1">Logo Madrasah (Supabase Storage: aset_madrasah)</label><input type="file" id="file-logo" accept="image/*" class="w-full border rounded-lg px-3 py-1.5 text-xs" /></div>
                             </div>
                             <div class="md:col-span-2 bg-sky-50/70 border border-sky-200 rounded-xl p-3.5 space-y-2">
-                                <label for="file-logo-sidebar" class="block font-bold text-slate-800 text-xs flex items-center gap-1.5">
-                                    <i class="fas fa-upload text-emerald-700"></i>
-                                    <span>Upload / Ganti Logo Menu Sebelah Kiri (Sidebar)</span>
-                                </label>
-                                <div class="flex flex-wrap items-center gap-2.5">
-                                    <img id="preview-logo-sidebar" src="https://placehold.co/80x80/ffffff/065f46?text=SKL" alt="Preview Logo Sidebar" class="hidden h-12 max-w-[140px] rounded-lg bg-emerald-800 px-2 py-1 object-contain shrink-0" />
-                                    <input type="file" id="file-logo-sidebar" accept="image/png,image/jpeg,image/webp,image/*" onchange="uploadLogoSidebarLangsung(event)" class="flex-1 min-w-[220px] border border-emerald-600 bg-white rounded-lg px-3 py-1.5 text-xs cursor-pointer" />
-                                    <button type="button" id="btn-reset-logo-sidebar" onclick="resetLogoSidebarKeMadrasah()" class="border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 font-semibold px-3 py-1.5 rounded-lg text-xs inline-flex items-center gap-1.5 cursor-pointer transition">
+    <label for="file-logo" class="block font-bold text-slate-800 text-xs flex items-center gap-1.5">
+        <i class="fas fa-image text-emerald-700"></i>
+        <span>Logo Madrasah (Supabase Storage: aset_madrasah)</span>
+    </label>
+    <div class="flex items-center gap-2.5">
+        <img id="preview-logo-admin" src="https://placehold.co/80x80/ffffff/065f46?text=SKL" alt="Preview Logo" class="hidden" />
+        <input type="file" id="file-logo" accept="image/*" class="w-full border border-emerald-600 bg-white rounded-lg px-3 py-1.5 text-xs cursor-pointer" />
+    </div>
+</div>                                    <button type="button" id="btn-reset-logo-sidebar" onclick="resetLogoSidebarKeMadrasah()" class="border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 font-semibold px-3 py-1.5 rounded-lg text-xs inline-flex items-center gap-1.5 cursor-pointer transition">
                                         <i class="fas fa-rotate-left"></i>
                                         <span>Reset ke Logo Madrasah</span>
                                     </button>
