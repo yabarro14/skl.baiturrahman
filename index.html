@@ -98,9 +98,9 @@
 
     <!-- Navbar (Muncul saat sudah masuk mode Hasil Siswa atau Dashboard Admin) -->
     <header id="main-navbar" class="hidden bg-emerald-900 text-white shadow-md sticky top-0 z-30 border-b border-emerald-700">
-        <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+        <div class="max-w-7xl mx-auto px-4 py-1 flex items-center justify-between gap-3">
             <div class="flex items-center gap-3 min-w-0">
-                <img id="nav-logo" src="https://placehold.co/80x80/ffffff/065f46?text=SKL" alt="Logo Madrasah" class="w-10 h-10 rounded-full bg-white p-0.5 object-contain shrink-0" />
+                <img id="nav-logo" src="https://placehold.co/80x80/ffffff/065f46?text=SKL" alt="Logo Madrasah" class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white p-0.5 object-contain shrink-0" />
                 <div class="truncate">
                     <div id="nav-nama-madrasah" class="text-sm sm:text-base font-extrabold tracking-wide truncate">MAS MA'ARIF BAITURRAHMAN BAGIK PAPAN</div>
                     <div class="text-[11px] text-emerald-200 font-medium">Sistem Informasi Kelulusan &amp; SKL Digital</div>
@@ -398,48 +398,44 @@
         <section id="view-admin" class="hidden max-w-7xl mx-auto px-4 py-6">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
                 <aside class="lg:col-span-3 bg-emerald-800 border border-emerald-700 rounded-2xl p-4 shadow-md h-fit space-y-4 text-white">
-                    <div class="flex items-center gap-3 pb-3 border-b border-emerald-700">
-                        <img id="aside-logo-madrasah" src="https://placehold.co/80x80/ffffff/065f46?text=SKL" alt="Logo" class="w-11 h-11 rounded-full bg-white border p-0.5 object-contain shrink-0" />
-                        <div class="min-w-0">
-                            <div id="aside-nama-madrasah" class="text-xs font-extrabold text-white truncate">MAS MA'ARIF BAITURRAHMAN BAGIK PAPAN</div>
-                            <div class="text-[11px] text-emerald-200 font-semibold">TP <span id="aside-tahun-pelajaran">2026/2027</span></div>
-                        </div>
-                    </div>
+    <div class="w-full flex items-center justify-center pt-1 pb-3 border-b border-emerald-700">
+        <img id="aside-logo-madrasah" src="https://hlderwdyrbmqujywazgx.supabase.co/storage/v1/object/public/aset_madrasah/LOGO%20SIKLUS.png" alt="Logo" class="block w-full h-auto max-h-48 object-contain" />
+    </div>
 
-                    <div class="text-[10px] font-bold uppercase tracking-wider text-emerald-200 px-2">Menu Utama</div>
-                    <nav class="space-y-1 text-xs font-semibold">
-                        <button type="button" data-admin-tab="tab-dashboard" onclick="switchAdminTab('tab-dashboard')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left bg-emerald-600 text-white cursor-pointer transition">
-                            <i class="fas fa-chart-pie w-4"></i> Dashboard Utama
-                        </button>
-                        <button type="button" data-admin-tab="tab-profil" onclick="switchAdminTab('tab-profil')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
-                            <i class="fas fa-school w-4"></i> Profil Madrasah &amp; Jadwal
-                        </button>
-                        <button type="button" data-admin-tab="tab-guru" onclick="switchAdminTab('tab-guru')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
-                            <i class="fas fa-chalkboard-user w-4"></i> Data Guru
-                        </button>
-                        <button type="button" data-admin-tab="tab-mapel" onclick="switchAdminTab('tab-mapel')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
-                            <i class="fas fa-book w-4"></i> Mata Pelajaran
-                        </button>
-                        <button type="button" data-admin-tab="tab-siswa" onclick="switchAdminTab('tab-siswa')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
-                            <i class="fas fa-users w-4"></i> Data Siswa
-                        </button>
-                        <button type="button" data-admin-tab="tab-nilai" onclick="switchAdminTab('tab-nilai')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
-                            <i class="fas fa-clipboard-list w-4"></i> Input Nilai &amp; Rekap
-                        </button>
-                        <button type="button" data-admin-tab="tab-input-guru" onclick="switchAdminTab('tab-input-guru')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
-                            <i class="fas fa-chalkboard-user w-4"></i> Input Nilai Guru
-                        </button>
-                        <button type="button" data-admin-tab="tab-admin-akun" onclick="switchAdminTab('tab-admin-akun')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
-                            <i class="fas fa-user-cog w-4"></i> Akun Admin
-                        </button>
-                    </nav>
+    <div class="text-[10px] font-bold uppercase tracking-wider text-emerald-200 px-2">Menu Utama</div>
+    <nav class="flex flex-col space-y-1 text-xs font-semibold">
+        <button type="button" data-admin-tab="tab-dashboard" onclick="switchAdminTab('tab-dashboard')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left bg-emerald-600 text-white cursor-pointer transition">
+            <i class="fas fa-chart-pie w-4"></i> Dashboard Utama
+        </button>
+        <button type="button" data-admin-tab="tab-profil" onclick="switchAdminTab('tab-profil')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
+            <i class="fas fa-school w-4"></i> Profil Madrasah &amp; Jadwal
+        </button>
+        <button type="button" data-admin-tab="tab-guru" onclick="switchAdminTab('tab-guru')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
+            <i class="fas fa-chalkboard-user w-4"></i> Data Guru
+        </button>
+        <button type="button" data-admin-tab="tab-mapel" onclick="switchAdminTab('tab-mapel')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
+            <i class="fas fa-book w-4"></i> Mata Pelajaran
+        </button>
+        <button type="button" data-admin-tab="tab-siswa" onclick="switchAdminTab('tab-siswa')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
+            <i class="fas fa-users w-4"></i> Data Siswa
+        </button>
+        <button type="button" data-admin-tab="tab-nilai" onclick="switchAdminTab('tab-nilai')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
+            <i class="fas fa-clipboard-list w-4"></i> Input Nilai &amp; Rekap
+        </button>
+        <button type="button" data-admin-tab="tab-input-guru" onclick="switchAdminTab('tab-input-guru')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
+            <i class="fas fa-chalkboard-user w-4"></i> Input Nilai Guru
+        </button>
+        <button type="button" data-admin-tab="tab-admin-akun" onclick="switchAdminTab('tab-admin-akun')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
+            <i class="fas fa-user-cog w-4"></i> Akun Admin
+        </button>
+    </nav>
 
-                    <div class="pt-3 border-t border-emerald-700">
-                        <button type="button" onclick="logoutAdmin()" class="w-full flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-xs font-bold bg-red-900 hover:bg-red-950 text-white cursor-pointer transition shadow-sm">
-                            <i class="fas fa-right-from-bracket w-4"></i> Keluar
-                        </button>
-                    </div>
-                </aside>
+    <div class="pt-3 border-t border-emerald-700">
+        <button type="button" onclick="logoutAdmin()" class="w-full flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-xs font-bold bg-red-900 hover:bg-red-950 text-white cursor-pointer transition shadow-sm">
+            <i class="fas fa-right-from-bracket w-4"></i> Keluar
+        </button>
+    </div>
+</aside>
 
                 <div class="lg:col-span-9 space-y-6">
                     <!-- TAB 1: DASHBOARD UTAMA -->
@@ -592,8 +588,33 @@
                             <div><label class="block font-semibold mb-1">Batas Waktu Lihat &amp; Unduh</label><input type="datetime-local" id="edit-batas-waktu-pengumuman" class="w-full border rounded-lg px-3 py-2" /></div>
                             <div><label class="block font-semibold mb-1">KKM (Kriteria Ketuntasan Minimal)</label><input type="number" id="edit-kkm" min="0" max="100" step="0.01" value="70" placeholder="Contoh: 70" class="w-full border rounded-lg px-3 py-2" /></div>
                             <div class="md:col-span-2 flex items-center gap-4">
-                                <img id="preview-logo-admin" src="https://placehold.co/80x80/ffffff/065f46?text=SKL" alt="Preview Logo" class="w-14 h-14 rounded-full border p-0.5 object-contain" />
-                                <div class="flex-1"><label class="block font-semibold mb-1">Logo Madrasah (Supabase Storage: aset_madrasah)</label><input type="file" id="file-logo" accept="image/*" class="w-full border rounded-lg px-3 py-1.5 text-xs" /></div>
+                                <div class="md:col-span-2">
+                                    <div class="md:col-span-2 bg-sky-50/70 border border-sky-200 rounded-xl p-3.5 space-y-2">
+                                        <label for="file-logo" class="block font-bold text-slate-800 text-xs flex items-center gap-1.5">
+                                            <i class="fas fa-image text-emerald-700"></i>
+                                            <span>Logo Madrasah (Supabase Storage: aset_madrasah)</span>
+                                        </label>
+                                        <div class="flex items-center gap-2.5">
+                                            <img id="preview-logo-admin" src="https://placehold.co/80x80/ffffff/065f46?text=SKL" alt="Preview Logo" class="hidden" />
+                                            <input type="file" id="file-logo" accept="image/*" class="w-full border border-emerald-600 bg-white rounded-lg px-3 py-1.5 text-xs cursor-pointer" />
+                                    </div>
+                            </div>
+                            <div class="md:col-span-2 bg-sky-50/70 border border-sky-200 rounded-xl p-3.5 space-y-2">
+                                <label for="file-logo-sidebar" class="block font-bold text-slate-800 text-xs flex items-center gap-1.5">
+                                    <i class="fas fa-upload text-emerald-700"></i>
+                                    <span>Upload / Ganti Logo Menu Sebelah Kiri (Sidebar)</span>
+                                </label>
+                                <div class="flex flex-wrap items-center gap-2.5">
+                                    <img id="preview-logo-sidebar" src="https://placehold.co/80x80/ffffff/065f46?text=SKL" alt="Preview Logo Sidebar" class="hidden h-12 max-w-[140px] rounded-lg bg-emerald-800 px-2 py-1 object-contain shrink-0" />
+                                    <input type="file" id="file-logo-sidebar" accept="image/png,image/jpeg,image/webp,image/*" onchange="uploadLogoSidebarLangsung(event)" class="flex-1 min-w-[220px] border border-emerald-600 bg-white rounded-lg px-3 py-1.5 text-xs cursor-pointer" />
+                                    <button type="button" id="btn-reset-logo-sidebar" onclick="resetLogoSidebarKeMadrasah()" class="border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 font-semibold px-3 py-1.5 rounded-lg text-xs inline-flex items-center gap-1.5 cursor-pointer transition">
+                                        <i class="fas fa-rotate-left"></i>
+                                        <span>Reset Logo</span>
+                                    </button>
+                                </div>
+                                <p class="text-[11px] text-slate-600 leading-snug">
+                                    Logo ini khusus tampil di panel navigasi sebelah kiri atas untuk Admin dan seluruh Dewan Guru (tersimpan otomatis ke server Supabase).
+                                </p>
                             </div>
                             <div class="md:col-span-2 pt-2"><button type="submit" id="btn-simpan-profil" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-4 py-2.5 rounded-xl cursor-pointer">Simpan Profil Madrasah</button></div>
                         </form>
@@ -1275,6 +1296,8 @@
         const STORAGE_ADMIN_TAB_KEY = 'skl_admin_active_tab_v1';
         const STORAGE_DETAIL_GURU_KEY = 'skl_detail_nilai_guru_v1';
         const STORAGE_JUMLAH_PG_MAPEL_KEY = 'skl_jumlah_pg_mapel_v1';
+        const STORAGE_SIDEBAR_LOGO_KEY = 'skl_sidebar_logo_url_v1';
+        const LOGO_SIDEBAR_PERMANEN = 'https://hlderwdyrbmqujywazgx.supabase.co/storage/v1/object/public/aset_madrasah/LOGO%20SIKLUS.png';
         const KETERANGAN_STATUS_SISWA = 'Berdasarkan kriteria kelulusan dan rapat pleno Kepala Madrasah dan Dewan Guru, peserta didik dinyatakan:';
 
         const PROFIL_DEFAULT = {
@@ -1288,7 +1311,8 @@
             nomor_sk_kelulusan: 'SKL/MA-BR/2027',
             tanggal_pengumuman: '05 Mei 2027',
             kkm: 70,
-            logo_url: 'https://placehold.co/80x80/ffffff/065f46?text=SKL'
+            logo_url: 'https://placehold.co/80x80/ffffff/065f46?text=SKL',
+            sidebar_logo_url: ''
         };
 
         let statusSiswaOverrideManual = false;
@@ -1777,6 +1801,81 @@
         }
         aktifkanRealtimeSiswa();
 
+        let channelRealtimeProfilLogo = null;
+        function terapkanLogoSidebarGlobal(url) {
+            const target = url
+                || (window.globalProfil && (globalProfil.sidebar_logo_url || globalProfil.logo_url))
+                || (window.PROFIL_DEFAULT && PROFIL_DEFAULT.logo_url)
+                || '';
+            if (!target) return;
+            if (typeof sinkronkanLogoSidebarSemuaRole === 'function') {
+                sinkronkanLogoSidebarSemuaRole(target);
+            } else {
+                document.querySelectorAll('aside img[id*="logo"], #aside-logo-madrasah, #preview-logo-sidebar').forEach(img => {
+                    img.src = target;
+                });
+            }
+        }
+        function aktifkanRealtimeProfilLogo() {
+            if (!supabaseSiap || !db || channelRealtimeProfilLogo || typeof db.channel !== 'function') return;
+            channelRealtimeProfilLogo = db
+                .channel('perubahan-profil-madrasah-logo')
+                .on(
+                    'postgres_changes',
+                    { event: '*', schema: 'public', table: 'profil_madrasah' },
+                    (payload) => {
+                        const row = payload && payload.new ? payload.new : null;
+                        if (!row) return;
+                        const logoSidebarBaru = row.sidebar_logo_url || '';
+                        const logoUtamaBaru = row.logo_url || '';
+                        if (window.globalProfil) {
+                            if (logoUtamaBaru) globalProfil.logo_url = logoUtamaBaru;
+                            globalProfil.sidebar_logo_url = logoSidebarBaru;
+                        }
+                        if (window.STORAGE_SIDEBAR_LOGO_KEY) {
+                            try {
+                                if (logoSidebarBaru) localStorage.setItem(STORAGE_SIDEBAR_LOGO_KEY, logoSidebarBaru);
+                                else localStorage.removeItem(STORAGE_SIDEBAR_LOGO_KEY);
+                            } catch (_) {}
+                        }
+                        terapkanLogoSidebarGlobal(logoSidebarBaru || logoUtamaBaru);
+                    }
+                )
+                .subscribe();
+        }
+        aktifkanRealtimeProfilLogo();
+
+        let channelRealtimeAktivitas = null;
+        function aktifkanRealtimeAktivitas() {
+            if (!supabaseSiap || !db || channelRealtimeAktivitas || typeof db.channel !== 'function') return;
+            channelRealtimeAktivitas = db
+                .channel('perubahan-aktivitas-kelulusan')
+                .on(
+                    'postgres_changes',
+                    { event: '*', schema: 'public', table: 'aktivitas_kelulusan' },
+                    async () => {
+                        await loadAktivitasSiswa();
+                    }
+                )
+                .subscribe();
+        }
+        aktifkanRealtimeAktivitas();
+
+        window.addEventListener('storage', (e) => {
+            if (window.STORAGE_SIDEBAR_LOGO_KEY && e.key === STORAGE_SIDEBAR_LOGO_KEY) {
+                terapkanLogoSidebarGlobal(e.newValue || '');
+            }
+        });
+
+        document.addEventListener('visibilitychange', () => {
+            if (!document.hidden) {
+                terapkanLogoSidebarGlobal();
+                if (supabaseSiap && db && !document.getElementById('view-admin')?.classList.contains('hidden')) {
+                    loadAktivitasSiswa();
+                }
+            }
+        });
+
         let globalProfil = { ...PROFIL_DEFAULT };
         let globalMapel = [];
         let globalSiswa = [];
@@ -1802,10 +1901,18 @@
             const setImgSrc = (id, src) => { const el = document.getElementById(id); if (el) el.src = src; };
             const setText = (id, txt) => { const el = document.getElementById(id); if (el) el.innerText = txt; };
 
+            let sidebarLogoSaved = profil.sidebar_logo_url || '';
+            if (!sidebarLogoSaved) {
+                try { sidebarLogoSaved = localStorage.getItem(STORAGE_SIDEBAR_LOGO_KEY) || ''; } catch (_) {}
+            }
+            const sidebarLogoSrc = sidebarLogoSaved || logoSrc;
+
             setImgSrc('nav-logo', logoSrc);
             setImgSrc('hero-logo', logoSrc);
-            setImgSrc('aside-logo-madrasah', logoSrc);
+            setImgSrc('aside-logo-madrasah', sidebarLogoSrc);
             setImgSrc('preview-logo-admin', logoSrc);
+            setImgSrc('preview-logo-sidebar', sidebarLogoSrc);
+            sinkronkanLogoSidebarSemuaRole(sidebarLogoSrc);
 
             setText('nav-nama-madrasah', profil.nama_madrasah);
             setText('hero-nama-madrasah', profil.nama_madrasah);
@@ -2110,7 +2217,7 @@
         }
 
         async function loadAktivitasSiswa() {
-            const gabungan = ambilAktivitasLokal();
+            const gabungan = {};
             if (db && supabaseSiap) {
                 try {
                     const { data, error } = await db.from('aktivitas_kelulusan').select('*');
@@ -2118,18 +2225,28 @@
                         data.forEach(row => {
                             const nisn = String(row.nisn || '').trim();
                             if (!nisn) return;
-                            const existing = gabungan[nisn] || {};
+                            const sudahLihat = Boolean(row.sudah_lihat);
+                            const sudahDownload = Boolean(row.sudah_download);
+                            if (!sudahLihat && !sudahDownload) return;
                             gabungan[nisn] = {
-                                nisn, nama_siswa: row.nama_siswa || existing.nama_siswa || '-', kelas: row.kelas || existing.kelas || '-',
-                                status_lulus: row.status_lulus || existing.status_lulus || '-', sudah_lihat: Boolean(row.sudah_lihat),
-                                waktu_lihat: row.waktu_lihat || null, sudah_download: Boolean(row.sudah_download), waktu_download: row.waktu_download || null
+                                nisn,
+                                nama_siswa: row.nama_siswa || '-',
+                                kelas: row.kelas || '-',
+                                status_lulus: row.status_lulus || '-',
+                                sudah_lihat: sudahLihat,
+                                waktu_lihat: row.waktu_lihat || null,
+                                sudah_download: sudahDownload,
+                                waktu_download: row.waktu_download || null
                             };
                         });
                         simpanAktivitasLokal(gabungan);
+                        globalAktivitas = gabungan;
+                        renderDashboardUtama();
+                        return;
                     }
                 } catch (_) {}
             }
-            globalAktivitas = gabungan;
+            globalAktivitas = ambilAktivitasLokal();
             renderDashboardUtama();
         }
 
@@ -2538,6 +2655,12 @@
                 data.jumlah_pg_mapel = { ...jumlahPgPerMapel };
                 simpanJumlahPgMapelLokal(jumlahPgPerMapel);
             }
+            if (data.sidebar_logo_url !== undefined) {
+                try {
+                    if (data.sidebar_logo_url) localStorage.setItem(STORAGE_SIDEBAR_LOGO_KEY, data.sidebar_logo_url);
+                    else localStorage.removeItem(STORAGE_SIDEBAR_LOGO_KEY);
+                } catch (_) {}
+            }
             terapkanProfilKeTampilan(data);
         }
 
@@ -2595,6 +2718,83 @@
                 tampilkanStatusAtasTengah('Berhasil menyimpan profil madrasah', { loading: false });
             } else alert('Gagal menyimpan profil: ' + error.message);
         }
+
+        function sinkronkanLogoSidebarSemuaRole(logoUrl) {
+    const polos = localStorage.getItem('skl_sidebar_polos_v1') === '1';
+    const targetUrl = LOGO_SIDEBAR_PERMANEN || logoUrl || globalProfil.logo_url || PROFIL_DEFAULT.logo_url;
+
+    document.querySelectorAll('aside img[id*="logo"], #aside-logo-madrasah').forEach(img => {
+        img.classList.toggle('hidden', polos);
+        if (!polos) img.src = targetUrl;
+    });
+}
+
+        async function simpanSidebarLogoKeServer(sidebarUrl) {
+            try {
+                if (sidebarUrl) localStorage.setItem(STORAGE_SIDEBAR_LOGO_KEY, sidebarUrl);
+                else localStorage.removeItem(STORAGE_SIDEBAR_LOGO_KEY);
+            } catch (_) {}
+
+            globalProfil = { ...globalProfil, sidebar_logo_url: sidebarUrl || '' };
+            const logoTampil = sidebarUrl || globalProfil.logo_url || PROFIL_DEFAULT.logo_url;
+            sinkronkanLogoSidebarSemuaRole(logoTampil);
+
+            if (supabaseSiap && db) {
+                const { error } = await db.from('profil_madrasah').upsert({
+                    id: 1,
+                    sidebar_logo_url: sidebarUrl || null
+                }, { onConflict: 'id' });
+                if (error && /sidebar_logo_url|column/i.test(error.message || '')) {
+                    console.warn('Kolom sidebar_logo_url belum ada di tabel profil_madrasah:', error.message);
+                } else if (error) {
+                    throw error;
+                }
+            }
+        }
+
+        async function uploadLogoSidebarLangsung(e) {
+            const file = e?.target?.files?.[0];
+            if (!file) return;
+            if (!pastikanSupabaseSiap()) return;
+            try {
+                tampilkanStatusAtasTengah('Mengunggah logo sidebar...', { loading: true, durasi: 0 });
+                const ext = (file.name.split('.').pop() || 'png').toLowerCase();
+                const namaFile = `logo_sidebar_${Date.now()}.${ext}`;
+                const { error: uploadErr } = await db.storage
+                    .from('aset_madrasah')
+                    .upload(namaFile, file, { contentType: file.type, upsert: true });
+                if (uploadErr) throw uploadErr;
+                const { data: publicUrlData } = db.storage.from('aset_madrasah').getPublicUrl(namaFile);
+                const sidebarUrl = `${publicUrlData.publicUrl}?v=${Date.now()}`;
+                localStorage.removeItem('skl_sidebar_polos_v1');
+                await simpanSidebarLogoKeServer(sidebarUrl);
+                tampilkanStatusAtasTengah('Logo sidebar berhasil diperbarui untuk Admin & seluruh Dewan Guru', { loading: false, durasi: 2800 });
+            } catch (err) {
+                alert('Gagal mengunggah logo sidebar: ' + (err?.message || err));
+                tampilkanBannerSegarkanDiLayar(false);
+            }
+        }
+
+        async function resetLogoSidebarKeMadrasah() {
+    const btn = document.getElementById('btn-reset-logo-sidebar');
+    try {
+        if (btn) btn.disabled = true;
+        tampilkanStatusAtasTengah('Mereset logo sidebar menjadi polos...', { loading: true, durasi: 0 });
+        const inp = document.getElementById('file-logo-sidebar');
+        if (inp) inp.value = '';
+
+        localStorage.setItem('skl_sidebar_polos_v1', '1');
+        await simpanSidebarLogoKeServer('');
+        sinkronkanLogoSidebarSemuaRole('');
+
+        tampilkanStatusAtasTengah('Logo sidebar sekarang polos hijau', { loading: false, durasi: 2400 });
+    } catch (err) {
+        alert('Gagal mereset logo sidebar: ' + (err?.message || err));
+        tampilkanBannerSegarkanDiLayar(false);
+    } finally {
+        if (btn) btn.disabled = false;
+    }
+}
 
         async function cekKelulusanSiswa(e) {
             e.preventDefault();
@@ -2917,7 +3117,7 @@
 
             if (tpDipilih) {
                 globalProfil = { ...globalProfil, tahun_pelajaran: tpDipilih };
-                document.getElementById('aside-tahun-pelajaran').innerText = tpDipilih;
+                const asideTpEl = document.getElementById('aside-tahun-pelajaran'); if (asideTpEl) asideTpEl.innerText = tpDipilih;
             }
 
             sessionStorage.setItem('admin_session', JSON.stringify(sesiLogin));
@@ -2933,6 +3133,11 @@
             document.getElementById('nav-admin-info').classList.remove('hidden');
             const labelRole = admin.role === 'guru' ? `Guru${admin.mapel_diampu ? ' - ' + admin.mapel_diampu : ''}` : `@${admin.username}`;
             document.getElementById('admin-active-name').innerText = `${admin.nama_lengkap} (${labelRole})`;
+            let sidebarLogoSesi = globalProfil.sidebar_logo_url || '';
+            if (!sidebarLogoSesi) {
+                try { sidebarLogoSesi = localStorage.getItem(STORAGE_SIDEBAR_LOGO_KEY) || ''; } catch (_) {}
+            }
+            sinkronkanLogoSidebarSemuaRole(sidebarLogoSesi || globalProfil.logo_url || PROFIL_DEFAULT.logo_url);
             terapkanHakAksesMenuRole(admin);
             if (admin.role !== 'guru') isiFormKredensialAdmin();
             sinkronkanTombolUndoHapusNilai();
