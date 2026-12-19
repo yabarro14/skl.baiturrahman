@@ -398,43 +398,44 @@
         <section id="view-admin" class="hidden max-w-7xl mx-auto px-4 py-6">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
                 <aside class="lg:col-span-3 bg-emerald-800 border border-emerald-700 rounded-2xl p-4 shadow-md h-fit space-y-4 text-white">
-                    <div class="w-full h-28 sm:h-32 flex items-center justify-center overflow-hidden rounded-xl border-b border-emerald-700 pb-2">
-                       <img id="aside-logo-madrasah" src="https://LINK-LOGO-SIKLUS-ANDA.png" alt="Logo" class="block w-full h-auto max-h-48 object-contain" />
+    <div class="w-full flex items-center justify-center pt-1 pb-3 border-b border-emerald-700">
+        <img id="aside-logo-madrasah" src="https://hlderwdyrbmqujywazgx.supabase.co/storage/v1/object/public/aset_madrasah/LOGO%20SIKLUS.png" alt="Logo" class="block w-full h-auto max-h-48 object-contain" />
+    </div>
 
-                    <div class="text-[10px] font-bold uppercase tracking-wider text-emerald-200 px-2">Menu Utama</div>
-                    <nav class="space-y-1 text-xs font-semibold">
-                        <button type="button" data-admin-tab="tab-dashboard" onclick="switchAdminTab('tab-dashboard')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left bg-emerald-600 text-white cursor-pointer transition">
-                            <i class="fas fa-chart-pie w-4"></i> Dashboard Utama
-                        </button>
-                        <button type="button" data-admin-tab="tab-profil" onclick="switchAdminTab('tab-profil')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
-                            <i class="fas fa-school w-4"></i> Profil Madrasah &amp; Jadwal
-                        </button>
-                        <button type="button" data-admin-tab="tab-guru" onclick="switchAdminTab('tab-guru')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
-                            <i class="fas fa-chalkboard-user w-4"></i> Data Guru
-                        </button>
-                        <button type="button" data-admin-tab="tab-mapel" onclick="switchAdminTab('tab-mapel')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
-                            <i class="fas fa-book w-4"></i> Mata Pelajaran
-                        </button>
-                        <button type="button" data-admin-tab="tab-siswa" onclick="switchAdminTab('tab-siswa')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
-                            <i class="fas fa-users w-4"></i> Data Siswa
-                        </button>
-                        <button type="button" data-admin-tab="tab-nilai" onclick="switchAdminTab('tab-nilai')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
-                            <i class="fas fa-clipboard-list w-4"></i> Input Nilai &amp; Rekap
-                        </button>
-                        <button type="button" data-admin-tab="tab-input-guru" onclick="switchAdminTab('tab-input-guru')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
-                            <i class="fas fa-chalkboard-user w-4"></i> Input Nilai Guru
-                        </button>
-                        <button type="button" data-admin-tab="tab-admin-akun" onclick="switchAdminTab('tab-admin-akun')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
-                            <i class="fas fa-user-cog w-4"></i> Akun Admin
-                        </button>
-                    </nav>
+    <div class="text-[10px] font-bold uppercase tracking-wider text-emerald-200 px-2">Menu Utama</div>
+    <nav class="flex flex-col space-y-1 text-xs font-semibold">
+        <button type="button" data-admin-tab="tab-dashboard" onclick="switchAdminTab('tab-dashboard')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left bg-emerald-600 text-white cursor-pointer transition">
+            <i class="fas fa-chart-pie w-4"></i> Dashboard Utama
+        </button>
+        <button type="button" data-admin-tab="tab-profil" onclick="switchAdminTab('tab-profil')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
+            <i class="fas fa-school w-4"></i> Profil Madrasah &amp; Jadwal
+        </button>
+        <button type="button" data-admin-tab="tab-guru" onclick="switchAdminTab('tab-guru')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
+            <i class="fas fa-chalkboard-user w-4"></i> Data Guru
+        </button>
+        <button type="button" data-admin-tab="tab-mapel" onclick="switchAdminTab('tab-mapel')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
+            <i class="fas fa-book w-4"></i> Mata Pelajaran
+        </button>
+        <button type="button" data-admin-tab="tab-siswa" onclick="switchAdminTab('tab-siswa')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
+            <i class="fas fa-users w-4"></i> Data Siswa
+        </button>
+        <button type="button" data-admin-tab="tab-nilai" onclick="switchAdminTab('tab-nilai')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
+            <i class="fas fa-clipboard-list w-4"></i> Input Nilai &amp; Rekap
+        </button>
+        <button type="button" data-admin-tab="tab-input-guru" onclick="switchAdminTab('tab-input-guru')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
+            <i class="fas fa-chalkboard-user w-4"></i> Input Nilai Guru
+        </button>
+        <button type="button" data-admin-tab="tab-admin-akun" onclick="switchAdminTab('tab-admin-akun')" class="admin-tab-btn w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-left text-emerald-50 hover:bg-emerald-600 hover:text-white cursor-pointer transition">
+            <i class="fas fa-user-cog w-4"></i> Akun Admin
+        </button>
+    </nav>
 
-                    <div class="pt-3 border-t border-emerald-700">
-                        <button type="button" onclick="logoutAdmin()" class="w-full flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-xs font-bold bg-red-900 hover:bg-red-950 text-white cursor-pointer transition shadow-sm">
-                            <i class="fas fa-right-from-bracket w-4"></i> Keluar
-                        </button>
-                    </div>
-                </aside>
+    <div class="pt-3 border-t border-emerald-700">
+        <button type="button" onclick="logoutAdmin()" class="w-full flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-xs font-bold bg-red-900 hover:bg-red-950 text-white cursor-pointer transition shadow-sm">
+            <i class="fas fa-right-from-bracket w-4"></i> Keluar
+        </button>
+    </div>
+</aside>
 
                 <div class="lg:col-span-9 space-y-6">
                     <!-- TAB 1: DASHBOARD UTAMA -->
