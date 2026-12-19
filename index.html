@@ -591,24 +591,6 @@
                                 <img id="preview-logo-admin" src="https://placehold.co/80x80/ffffff/065f46?text=SKL" alt="Preview Logo" class="hidden w-20 h-20 rounded-full border p-0.5 object-contain bg-white" />
                                 <div class="flex-1"><label class="block font-semibold mb-1">Logo Madrasah (Supabase Storage: aset_madrasah)</label><input type="file" id="file-logo" accept="image/*" class="w-full border rounded-lg px-3 py-1.5 text-xs" /></div>
                             </div>
-                            <div class="md:col-span-2 bg-sky-50/70 border border-sky-200 rounded-xl p-3.5 space-y-2">
-                                <label for="file-logo-sidebar" class="block font-bold text-slate-800 text-xs flex items-center gap-1.5">
-                                    <i class="fas fa-upload text-emerald-700"></i>
-                                    <span>Upload / Ganti Logo Menu Sebelah Kiri (Sidebar)</span>
-                                </label>
-                                <div class="flex flex-wrap items-center gap-2.5">
-                                    <img id="sidebarLogoPreview" src="..." style="display: none;" alt="Preview Logo">
-                                    <img id="preview-logo-sidebar" src="https://placehold.co/80x80/ffffff/065f46?text=SKL" alt="Preview Logo Sidebar" class="hidden h-16 max-w-[180px] rounded-lg bg-emerald-800 px-2 py-1 object-contain shrink-0" />
-                                    <input type="file" id="file-logo-sidebar" accept="image/png,image/jpeg,image/webp,image/*" onchange="uploadLogoSidebarLangsung(event)" class="flex-1 min-w-[220px] border border-emerald-600 bg-white rounded-lg px-3 py-1.5 text-xs cursor-pointer" />
-                                    <button type="button" id="btn-reset-logo-sidebar" onclick="resetLogoSidebarKeMadrasah()" class="border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 font-semibold px-3 py-1.5 rounded-lg text-xs inline-flex items-center gap-1.5 cursor-pointer transition">
-                                        <i class="fas fa-rotate-left"></i>
-                                        <span>Reset ke Logo Madrasah</span>
-                                    </button>
-                                </div>
-                                <p class="text-[11px] text-slate-600 leading-snug">
-                                    Logo ini khusus tampil di panel navigasi sebelah kiri atas untuk Admin dan seluruh Dewan Guru (tersimpan otomatis ke server Supabase).
-                                </p>
-                            </div>
                             <div class="md:col-span-2 pt-2"><button type="submit" id="btn-simpan-profil" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-4 py-2.5 rounded-xl cursor-pointer">Simpan Profil Madrasah</button></div>
                         </form>
 
@@ -1896,7 +1878,6 @@
             setImgSrc('hero-logo', logoSrc);
             setImgSrc('aside-logo-madrasah', sidebarLogoSrc);
             setImgSrc('preview-logo-admin', logoSrc);
-            setImgSrc('preview-logo-sidebar', sidebarLogoSrc);
             sinkronkanLogoSidebarSemuaRole(sidebarLogoSrc);
 
             setText('nav-nama-madrasah', profil.nama_madrasah);
@@ -2711,73 +2692,6 @@
                 img.src = targetUrl;
             });
         }
-
-        async function simpanSidebarLogoKeServer(sidebarUrl) {
-            try {
-                if (sidebarUrl) localStorage.setItem(STORAGE_SIDEBAR_LOGO_KEY, sidebarUrl);
-                else localStorage.removeItem(STORAGE_SIDEBAR_LOGO_KEY);
-            } catch (_) {}
-
-            globalProfil = { ...globalProfil, sidebar_logo_url: sidebarUrl || '' };
-            const logoTampil = sidebarUrl || globalProfil.logo_url || PROFIL_DEFAULT.logo_url;
-            sinkronkanLogoSidebarSemuaRole(logoTampil);
-
-            if (supabaseSiap && db) {
-                const { error } = await db.from('profil_madrasah').upsert({
-                    id: 1,
-                    sidebar_logo_url: sidebarUrl || null
-                }, { onConflict: 'id' });
-                if (error && /sidebar_logo_url|column/i.test(error.message || '')) {
-                    console.warn('Kolom sidebar_logo_url belum ada di tabel profil_madrasah:', error.message);
-                } else if (error) {
-                    throw error;
-                }
-            }
-        }
-
-        async function uploadLogoSidebarLangsung(e) {
-            const file = e?.target?.files?.[0];
-            if (!file) return;
-            if (!pastikanSupabaseSiap()) return;
-            try {
-                tampilkanStatusAtasTengah('Mengunggah logo sidebar...', { loading: true, durasi: 0 });
-                const ext = (file.name.split('.').pop() || 'png').toLowerCase();
-                const namaFile = `logo_sidebar_${Date.now()}.${ext}`;
-                const { error: uploadErr } = await db.storage
-                    .from('aset_madrasah')
-                    .upload(namaFile, file, { contentType: file.type, upsert: true });
-                if (uploadErr) throw uploadErr;
-                const { data: publicUrlData } = db.storage.from('aset_madrasah').getPublicUrl(namaFile);
-                const sidebarUrl = `${publicUrlData.publicUrl}?v=${Date.now()}`;
-                localStorage.removeItem('skl_sidebar_polos_v1');
-                await simpanSidebarLogoKeServer(sidebarUrl);
-                tampilkanStatusAtasTengah('Logo sidebar berhasil diperbarui untuk Admin & seluruh Dewan Guru', { loading: false, durasi: 2800 });
-            } catch (err) {
-                alert('Gagal mengunggah logo sidebar: ' + (err?.message || err));
-                tampilkanBannerSegarkanDiLayar(false);
-            }
-        }
-
-        async function resetLogoSidebarKeMadrasah() {
-    const btn = document.getElementById('btn-reset-logo-sidebar');
-    try {
-        if (btn) btn.disabled = true;
-        tampilkanStatusAtasTengah('Mereset logo sidebar menjadi polos...', { loading: true, durasi: 0 });
-        const inp = document.getElementById('file-logo-sidebar');
-        if (inp) inp.value = '';
-
-        localStorage.setItem('skl_sidebar_polos_v1', '1');
-        await simpanSidebarLogoKeServer('');
-        sinkronkanLogoSidebarSemuaRole('');
-
-        tampilkanStatusAtasTengah('Logo sidebar sekarang polos hijau', { loading: false, durasi: 2400 });
-    } catch (err) {
-        alert('Gagal mereset logo sidebar: ' + (err?.message || err));
-        tampilkanBannerSegarkanDiLayar(false);
-    } finally {
-        if (btn) btn.disabled = false;
-    }
-}
 
         async function cekKelulusanSiswa(e) {
             e.preventDefault();
