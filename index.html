@@ -1795,16 +1795,11 @@
 
         let channelRealtimeProfilLogo = null;
         function terapkanLogoSidebarGlobal(url) {
-    const target = 'https://hlderwdyrbmqujywazgx.supabase.co/storage/v1/object/public/aset_madrasah/LOGO%20SIKLUS.png';
-    document.querySelectorAll('aside img[id*="logo"], #aside-logo-madrasah').forEach(img => {
-        img.classList.remove('hidden');
-        img.src = target;
-    });
-} else {
-                document.querySelectorAll('aside img[id*="logo"], #aside-logo-madrasah, #preview-logo-sidebar').forEach(img => {
-                    img.src = target;
-                });
-            }
+            const target = 'https://hlderwdyrbmqujywazgx.supabase.co/storage/v1/object/public/aset_madrasah/LOGO%20SIKLUS.png';
+            document.querySelectorAll('aside img[id*="logo"], #aside-logo-madrasah').forEach(img => {
+                img.classList.remove('hidden');
+                img.src = target;
+            });
         }
         function aktifkanRealtimeProfilLogo() {
             if (!supabaseSiap || !db || channelRealtimeProfilLogo || typeof db.channel !== 'function') return;
@@ -2710,13 +2705,12 @@
         }
 
         function sinkronkanLogoSidebarSemuaRole(logoUrl) {
-    const targetUrl = 'https://hlderwdyrbmqujywazgx.supabase.co/storage/v1/object/public/aset_madrasah/LOGO%20SIKLUS.png';
-    document.querySelectorAll('aside img[id*="logo"], #aside-logo-madrasah').forEach(img => {
-        img.classList.remove('hidden');
-        img.src = targetUrl;
-    });
-});
-}
+            const targetUrl = 'https://hlderwdyrbmqujywazgx.supabase.co/storage/v1/object/public/aset_madrasah/LOGO%20SIKLUS.png';
+            document.querySelectorAll('aside img[id*="logo"], #aside-logo-madrasah').forEach(img => {
+                img.classList.remove('hidden');
+                img.src = targetUrl;
+            });
+        }
 
         async function simpanSidebarLogoKeServer(sidebarUrl) {
             try {
